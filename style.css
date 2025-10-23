@@ -1,0 +1,21 @@
+body {
+    background-color: hsl(212, 45%, 89%);
+}
+
+main{
+     background-color: white;
+     align-items:r;
+     width: 300px;
+     text-align: center;
+     padding: 1rem;
+}
+
+img{
+    width: 300px;
+}
+
+.container{
+    display: grid;
+    justify-content: center;
+    margin-top: 10%;
+}
