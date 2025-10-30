@@ -19,3 +19,8 @@ img{
     justify-content: center;
     margin-top: 10%;
 }
+tr:nth-child(even){
+ background-color: rgb(18, 18, 150);
+ color: grey;
+}
+
